@@ -5,9 +5,7 @@ Analysis of a simulated denial-of-service (DoS) attack using the NIST Cybersecur
 
 ## Summary
 
-- A multimedia company experienced a two-hour network outage caused by an ICMP flood attack. 
-- An improperly configured firewall allowed incoming ICMP traffic to overwhelm the network. 
-- The incident management team blocked incoming ICMP packets, shut down non-critical services and restored critical services.
+A multimedia company experienced a two-hour network outage caused by an ICMP flood attack. An improperly configured firewall allowed incoming ICMP traffic to overwhelm the network. The incident management team blocked incoming ICMP packets, shut down non-critical services and restored critical services.
 
 ## Identify
 
